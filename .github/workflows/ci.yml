@@ -12,9 +12,9 @@ jobs:
         os: [ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # CI builds against indimq-c main; releases use the pinned INDIMQ_C_GIT_TAG.
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           repository: kovaiedge/indimq-c
           path: indimq-c
@@ -27,12 +27,12 @@ jobs:
   integration:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
           repository: kovaiedge/indimq-c
           path: indimq-c
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           repository: kovaiedge/IndiMQ
           path: indimq
